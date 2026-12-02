@@ -4,7 +4,7 @@ Every member owns a distinct, testable module and must be able to explain and li
 
 ---
 
-## Member 1 — Domain Models, Ingestion & CLI / Reporting
+## Swathi  — Domain Models, Ingestion & CLI / Reporting
 **Packages:** `com.cs019.grap.model`, `com.cs019.grap.cli`  
 **Owns:**
 - Core domain entities: `Region`, `GrapStage`, `DailyBulletin`, `Entity` (`ConstructionSite`, `Fleet`, `Industry`), `ExemptionCertificate`, `ViolationRecord`, `ComplianceDecision`
@@ -15,7 +15,7 @@ Every member owns a distinct, testable module and must be able to explain and li
 
 ---
 
-## Member 2 — GRAP Stage State Machine, Hysteresis & Forecast Engine
+## Akshat Tiwari — GRAP Stage State Machine, Hysteresis & Forecast Engine
 **Packages:** `com.cs019.grap.stage`  
 **Owns:**
 - `StageEngine` & `RegionStageState`
@@ -29,7 +29,7 @@ Every member owns a distinct, testable module and must be able to explain and li
 
 ---
 
-## Member 3 — Compliance Evaluator, Exemptions & Penalty/Violation Engine
+## Daksha — Compliance Evaluator, Exemptions & Penalty/Violation Engine
 **Packages:** `com.cs019.grap.compliance`, `com.cs019.grap.penalty`  
 **Owns:**
 - `ComplianceEvaluator`: strict precedence (`SEALED` → `National Security` → `ExemptionCertificate` → Cumulative Stage Rules `I..IV`)
