@@ -33,14 +33,14 @@ public enum GrapStage {
     }
 
     /**
-     * Hysteresis threshold: lowerThreshold - 20 (BR-04).
+     * Hysteresis threshold: (lowerThreshold - 1) - 20 (BR-04).
      * STAGE_IV -> 430, STAGE_III -> 380, STAGE_II -> 280, STAGE_I -> 180.
      */
     public int getHysteresisThreshold() {
         if (this == NONE) {
             return 0;
         }
-        return lowerThreshold - 20;
+        return (lowerThreshold - 1) - 20;
     }
 
     public boolean isAtLeast(GrapStage other) {
